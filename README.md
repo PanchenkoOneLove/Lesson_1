@@ -198,7 +198,7 @@ $$r = \frac{\sum(x_i - \bar{x})(y_i - \bar{y})}{\sqrt{\sum(x_i - \bar{x})^2 \cdo
 Корреляция — первый шаг в анализе: позволяет понять, **какие признаки** связаны с целевой переменной, ещё **до обучения модели**.
 
 ```python
-df.corr(numeric_only=True)['target'].sort_values(ascending=False)
+df.corr(numeric_only=True)
 ```
 
 ---
