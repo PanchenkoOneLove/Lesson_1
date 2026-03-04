@@ -24,7 +24,7 @@ Lesson_1/
 **Windows:**
 ```bash
 python -m venv venv
-venv\Scripts\activate
+venv\Scripts\Activate.ps1
 ```
 
 **Linux / macOS:**
